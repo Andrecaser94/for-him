@@ -1,0 +1,70 @@
+body {
+    background-color: rgb(246, 243, 224);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+h1 {
+    color: rgb(127, 12, 12);
+    font-family: 'Ballet', cursive;
+    font-size: 100px;
+    font-weight: 200;
+    margin-top: 200px;
+}
+
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+button {
+    background-color: #7a0c0c;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3 ease;
+    position: relative;
+    font-family: 'Zalando Sans Expanded', sans-serif;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.heart {
+    position: absolute;
+    color: rgb(163, 22, 22);
+    font-size: 24;
+    animation: float 3s linear forwards;
+}
+
+@keyframes float {
+   0% {
+    transform: translateY(0);
+    opacity: 1;
+   }
+   100% {
+    transform: translateY(-200px);
+    opacity: 0;
+   } 
+}
+
+/*.buttons button {
+    background-color: rgb(220, 210, 197);
+    color: rgb(127, 12, 12);
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold
+}*/
