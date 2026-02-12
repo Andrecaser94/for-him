@@ -12,6 +12,10 @@ h1 {
     font-size: 100px;
     font-weight: 200;
     margin-top: 200px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    word-wrap: break-word;
 }
 
 .buttons {
@@ -58,10 +62,25 @@ button:hover {
 }
 
 @media screen and (max-width: 768px) {
-    h1 {
-        font-size: 60px;
-        margin-top: 150px;
+     h1 {
+        font-size: 32px; 
+        margin-top: 120px;
+        line-height: 1.2;
     }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 10px; 
+        flex-wrap: nowrap;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        width: auto; 
+    }
+
 }
 
 /*.buttons button {
