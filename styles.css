@@ -57,6 +57,13 @@ button:hover {
    } 
 }
 
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 60px;
+        margin-top: 150px;
+    }
+}
+
 /*.buttons button {
     background-color: rgb(220, 210, 197);
     color: rgb(127, 12, 12);
